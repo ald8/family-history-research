@@ -27,7 +27,7 @@ For Jewish families, suggest free accounts at JewishGen and FamilySearch on the 
 
 | Source | Good for | Watch out for |
 | --- | --- | --- |
-| [JewishGen](https://www.jewishgen.org/databases/all/), search of all databases | Jewish births, marriages, deaths, revision lists, draft lists, the 1897 census and cards of evacuees in Tashkent, above all for Ukraine and Lithuania. Many rows link to the scan or give its archive reference | Free account. Use Latin letters and the phonetic search, first the surname alone, then surname and town. Surname plus "any field" also finds patronymics. Thin for some towns. Records are added every month, so date each miss and repeat it later. On an evacuee's card, "жена" (wife) means that the surname is the husband's |
+| [JewishGen](https://www.jewishgen.org/databases/all/), search of all databases | Jewish births, marriages, deaths, revision lists, draft lists, the 1897 census and cards of evacuees in Tashkent, above all for Ukraine and Lithuania. Many rows link to the scan or give its archive reference | Free account. Use Latin letters and the phonetic search, first the surname alone, then surname and town. The search takes two criteria. Surname plus "any field" also finds patronymics, and "given name" matches the father's name too. "Any field" accepts a year but not an archive reference. Older lists can be indexed in Polish spelling and later ones in Russian spelling (Mowsza and Movsha, Leyb and Leiba), so try both. Thin for some towns. Records are added every month, so date each miss and repeat it later. On an evacuee's card, "жена" (wife) means that the surname is the husband's |
 | [FamilySearch](https://www.familysearch.org), record search | Indexed registers and the 1897 census for parts of Ukraine. Scans open at home | Free account. Cyrillic with exact spelling and the father's name worked. Leave out its user-made Family Tree. Its terms forbid bulk downloads and scraping, so we searched one name at a time in the person's own browser. Its separate full-text search found nothing even for Иванов, so a miss there proves nothing |
 | [forum.j-roots.info](https://forum.j-roots.info) | Volunteer lists of surnames by archive file for Jewish towns, such as the 1897 census of a whole district | Topics open without an account, but the forum's own search does not, so find them with a web search. The lists are folded away: read `textContent`, because the visible text skips them |
 | [archival.name](https://archival.name) | Name index made with AI, mostly for Ukraine: 1897 census, 1926 family cards, Kyiv births 1920–1936, Kyiv deaths, marriages and divorces 1919–1936, Odessa rabbinate indexes, address books, titles of archive files. Also finds people in other roles, such as the doctor named in a death record | **Only the person searches it, not you**, see "archival.name" below. Searching needs no account, opening a record needs a free one. Hourly and daily limits. Readings contain errors. A hit with only an initial is a lead until an address or a relative matches |
@@ -51,10 +51,11 @@ They show what survives and where.
 | [Routes to Roots](https://www.rtrfoundation.org), Archive Database | Which Jewish records survive for a town, with archive references | Spell towns as in Russian, not as in Ukrainian. It has no scans, so look for each reference on Commons |
 | [Ukrainian Wikisource](https://uk.wikisource.org), pages `Архів:…` | Catalogue of the scans on Commons by archive, fond and series, and by Jewish town | A listed file may not be uploaded yet |
 | Union catalogue of register books (Зведений каталог метричних книг), on Commons | Which years survive for a congregation, and in which archive | Newly found books are missing |
-| [eais.archyvai.lt](https://eais.archyvai.lt/repo-ext/) | Catalogue of the Lithuanian archives, with some scans open, revision lists among them | No account. Inventories open as PDF files under "Rinkmenos" on the inventory's page. File titles rarely contain surnames. School inventories list certificates by year of graduation |
+| [eais.archyvai.lt](https://eais.archyvai.lt/repo-ext/) | Catalogue of the Lithuanian archives, with some scans open, among them revision lists and older lists of Jews | No account. Inventories open as PDF files under "Rinkmenos" on the inventory's page. File titles rarely contain surnames. School inventories list certificates by year of graduation |
 | [e-resource.tsdavo.gov.ua](https://e-resource.tsdavo.gov.ua) | Files of ЦДАВО, a central state archive in Kyiv, with open scans | No account |
 | [metriki.gaso-ural.ru](https://metriki.gaso-ural.ru) | Church registers and revision lists of the Sverdlovsk archive up to 1918, scans open | No account. Files are labelled by reference only, so find the village and its reference first |
 | [searcharchives.net.ua](https://searcharchives.net.ua) | File titles and some name indexes of 13 Ukrainian archives in one search, personal files among them. No account | It also returns similar surnames, and most files have no scan |
+| [LitvakSIG](https://www.litvaksig.org/research/grand-duchy-of-lithuania-gdl/) | The 1784 census of Jews in the Grand Duchy of Lithuania, as PDF files by district | No account. First names and fathers' names, almost no surnames, no ages. For personal use |
 
 ### Then, machine-read text
 
@@ -95,9 +96,24 @@ Books of a townsmen's board (мещанская управа, міщанське
 
 Revision lists have supplementary lists, often a year or so after the main one. They can name wives and brothers that the main list leaves out. Lists of Jews made for resettlement or taxes can reach back before the oldest surviving revision.
 
+### Lithuania before surnames
+
+Jewish families there mostly took surnames in the early 1800s. We went further back in Vilnius this way:
+
+1. Start from the first list that gives both a surname and an age.
+2. Go back through the list of 1795, which has ages. The lists of 1784 and 1765 have none, so they can only support a match.
+3. Follow each candidate forward again. The list of 1813 says what became of the people in the list of 1795: who died, who moved, when and where to.
+4. A match on first name, father's name and age, without a surname, stays a hypothesis.
+
+For the city of Vilnius, eais.archyvai.lt has open scans of the 1765 census and of lists from 1795, about 1805, 1813 and 1816, in fond 515, series 15. You can open a file by its reference: `https://eais.archyvai.lt/repo-ext/search?query=&queryType=ANY_WORD&fond=515&series=15&file=<number>&sortBy=score&sortDirection=desc&pageSize=20&pageIndex=0`. Adding dates to that address broke the search.
+
+### Kyiv
+
 For Kyiv, the rabbinate's registers are ЦДІАК fond 1164, series 1, with alphabet volumes that make a fast way in. Registry office books of the 1920s and 1930s are ДАК fond Р-1654. archival.name says it has read every page of the 789 books of this fond on Commons, so have the person search there before you read any of them. People often registered outside their own district, so check the others. The fond also has books of surname changes: an entry gives both surnames, the birth date and the address.
 
 To find a married daughter in Kyiv, use the rabbinate's marriage index of 1911–1918 on Commons. It lists the grooms, with the bride's first name beside them, so look under the husband's surname and then open the record.
+
+### All regions
 
 After the war many lost records were restored, sometimes by court decision and often years later. Look for books marked "поновлені" or "восстановленные", which can hold births and marriages from decades before.
 
