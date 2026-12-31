@@ -27,6 +27,7 @@ We did not measure tokens. We counted pages instead. Every scanned page an agent
 - An index of marriages was sorted by groom, so a search for the bride's surname found nothing.
 - Grave databases list women under their married names, so a search for a maiden name found no sisters.
 - A list of a district left out the district's main town.
+- An index covered only 178 of a list's 219 sheets. The suburbs, the part we needed, were on the other 41.
 - A file title promised years that were not in the file.
 - Some sites find only whole surnames, so a part of a name returns nothing.
 - After about 20 pages, one site stopped answering. That is a pause, not a "not found".

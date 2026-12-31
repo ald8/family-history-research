@@ -102,7 +102,7 @@ Jewish families there mostly took surnames in the early 1800s. We went further b
 
 1. Start from the first list that gives both a surname and an age.
 2. Go back through the list of 1795, which has ages. The lists of 1784 and 1765 have none, so they can only support a match.
-3. Follow each candidate forward again. The list of 1813 says what became of the people in the list of 1795: who died, who moved, when and where to.
+3. Follow each candidate forward again. The list of 1813 says what became of the people in the list of 1795: who died, who moved, when and where to. It repeats each person's age from the earlier list and keeps the families in nearly the same order. A grown son can stand right after his father's household as a head of his own, often with a new surname. An index search by the father does not show him, so read the neighbouring entries on the scan.
 4. A match on first name, father's name and age, without a surname, stays a hypothesis.
 
 The Vilnius list of about 1805 is indexed on JewishGen, so search there before you read it. For the city of Vilnius, eais.archyvai.lt has open scans of the 1765 census and of lists from 1795, about 1805, 1813 and 1816, in fond 515, series 15. You can open a file by its reference: `https://eais.archyvai.lt/repo-ext/search?query=&queryType=ANY_WORD&fond=515&series=15&file=<number>&sortBy=score&sortDirection=desc&pageSize=20&pageIndex=0`. Adding dates to that address broke the search.

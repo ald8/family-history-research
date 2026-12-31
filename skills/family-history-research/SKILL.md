@@ -94,7 +94,7 @@ Also search by address and trade, which gets around misspelled surnames. City di
 - When records disagree, keep both versions with their sources and say which is likelier and why. An official correction or a record made close to the event usually weighs more.
 - Family memory is a source, but label it as memory. Quote it word for word with the date it was told. If a worn stone or a faint page disagrees with the family, ask for a clearer photo before you call the family wrong.
 - Ask what each date is the date of. A date on a photo or a copy may be the day it was certified, not the day of the event. Read the whole text, front and back, before you use one date from it.
-- Try to break the match you like most. Look in the same book for a second person of that name, and follow each candidate forward: a later list that shows one of them dead or moved away removes them in minutes. Cousins named after one grandfather can share a surname, a first name and nearly an age.
+- Try to break the match you like most. Look in the same book for a second person of that name, and follow each candidate into the next census: a later list that shows one of them dead, moved away or living under another surname removes them in minutes. Cousins named after one grandfather can share a surname, a first name and nearly an age.
 - Mark uncertain readings as uncertain. Before a link rests on one hard-to-read page, get a fresh reading: give a second reader only the image, without the name you expect. If there is no second reader, write down what you see letter by letter before comparing it with the expected name.
 - Countries changed from the Julian to the Gregorian calendar in different years. Keep the original date and put the converted one beside it.
 
@@ -120,7 +120,7 @@ Test every empty result with something you know is there. In a database, try a v
 
 Work down this list. The regional file names the sites.
 
-1. **Name indexes.** Before opening any scan, ask "has someone already indexed this?" and log where you looked. Try the surname alone first, with no town. If the surname is common, add the father's name or a year instead of the town. Volunteer lists on forums count too. To see whether an index covers a whole book, take four or five surnames from the start, middle and end of the scan and look each one up. If all are there, search the index and do not read the book.
+1. **Name indexes.** Before opening any scan, ask "has someone already indexed this?" and log where you looked. Try the surname alone first, with no town. If the surname is common, add the father's name or a year instead of the town. Volunteer lists on forums count too. To see whether an index covers a whole book, compare its last page number with the book's, and look up four or five surnames from the start, middle and end of the scan. If all are there, search the index and do not read the book. If some pages are missing from it, log which ones and read only those by eye.
 2. **Finding aids**: catalogues that show which books survive for a place, and in which archive.
 3. **Machine-read text**: directories, newspapers, handwriting search. The letters are misread, so try shorter forms.
 4. **Pages by eye**, last. Read [references/scanned-books.md](references/scanned-books.md) first.
