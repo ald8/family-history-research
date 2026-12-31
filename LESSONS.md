@@ -25,6 +25,7 @@ We did not measure tokens. We counted pages instead. Every scanned page an agent
 ## The gaps that look like answers
 
 - An index of marriages was sorted by groom, so a search for the bride's surname found nothing.
+- We logged a list as read after finding our own household in it. A married sister stood on the lines directly above.
 - Grave databases list women under their married names, so a search for a maiden name found no sisters.
 - A list of a district left out the district's main town.
 - An index covered only 178 of a list's 219 sheets. The suburbs, the part we needed, were on the other 41.

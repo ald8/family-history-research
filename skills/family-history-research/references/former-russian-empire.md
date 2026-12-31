@@ -33,7 +33,7 @@ For Jewish families, suggest free accounts at JewishGen and FamilySearch on the 
 | [archival.name](https://archival.name) | Name index made with AI, mostly for Ukraine: 1897 census, 1926 family cards, Kyiv births 1920–1936, Kyiv deaths, marriages and divorces 1919–1936, Odessa rabbinate indexes, address books, titles of archive files. Also finds people in other roles, such as the doctor named in a death record | **Only the person searches it, not you**, see "archival.name" below. Searching needs no account, opening a record needs a free one. Hourly and daily limits. Readings contain errors. A hit with only an initial is a lead until an address or a relative matches |
 | [koreni.org.ua](https://koreni.org.ua) | Indexes and surname lists for Ukraine | Some lists give surnames only |
 | [ukrfamily.com.ua](https://ukrfamily.com.ua) | Name index of residents of Kyiv before 1917 | An index, so find the record itself |
-| [Yad Vashem names database](https://collections.yadvashem.org/en/names) | Victims, pages of testimony naming parents and maiden names, and evacuation lists of 1942 with patronymic, birth year, job and wife. The scan of a list shows the whole family, which can tie a Soviet name to an older Yiddish one | Testimony is memory. Try the synonym search |
+| [Yad Vashem names database](https://collections.yadvashem.org/en/names) | Victims, pages of testimony naming parents and maiden names, and evacuation lists of 1942 with patronymic, birth year, job and wife. The scan of a list shows the whole family, which can tie a Soviet name to an older Yiddish one | Testimony is memory. The index has mistakes, birthplaces among them, so open the scan. Try the synonym search. The ordinary search leaves out the mother's maiden name, see "Yad Vashem" below |
 | [pamyat-naroda.ru](https://pamyat-naroda.ru) and [podvignaroda.ru](https://podvignaroda.ru) | Soviet soldiers, losses, awards. Award cards of 1985 give the birthplace | Full namesakes are common. The first may show a robot check, which only the person may pass. After that, the place of birth works as a filter |
 | [toldot.com](https://toldot.com/life/cemetery/) | Jewish cemeteries in Russia, Ukraine and Tashkent, with photos of the stones and a list of who is buried together | No account. Search the surname in Cyrillic. Women are under their married names, so a miss on a maiden name proves nothing |
 | A city's own cemetery database, if it has one, such as [ritual-archive.ru](https://ritual-archive.ru) for Yekaterinburg | Exact dates, headstone photos and who shares the plot. A good first step when the town of burial is known | It does not name parents. Typed dates contain mistakes, so read the photo, and on a worn stone ask the family for a clearer one. Let the family confirm the portrait |
@@ -83,6 +83,17 @@ Its terms, as of 30 December 2026, forbid scripts, bots and other automated acce
 - Names appear in Polish-style Latin letters, with w for в and sz for ш. A "sounds like" search for the usual English spelling found them.
 - An opened record gives the archive reference and a link to the scan on Commons. Read that scan yourself.
 - A collection that was not opened was not searched, so do not log it as a miss.
+
+## Yad Vashem: finding a married sister
+
+Use this when a sister married and her new surname is unknown. It worked for us on 31 December 2026.
+
+1. **Search by the mother's maiden name.** The ordinary "last name or maiden name" search does not look there. The advanced form has its own field for it, and this address opens it directly: `https://collections.yadvashem.org/en/names/search-results?page=1&s_mother_maiden_name_search_en=SURNAME&t_mother_maiden_name_search_en=yvSynonym&s_place_permanent_search_en=TOWN&t_place_permanent_search_en=yvSynonym`. It finds the sister's children.
+2. **Search by the submitter's name.** One person often filed pages for the whole family.
+3. **Open the scan of each page.** A wife's maiden name can be on the page and not in the index.
+4. **In the evacuation lists, read everyone at the same address.** Relatives with another surname were often listed as the next family.
+
+Do not search for submitters or children who may be living.
 
 ## Tips for these sources
 

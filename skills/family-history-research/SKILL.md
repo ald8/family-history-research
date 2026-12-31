@@ -81,7 +81,7 @@ Also:
 5. **Log it at once**, including empty results.
 6. **Update tree, sources and notes**, then choose the next weakest link.
 
-When a line is stuck, research brothers, sisters, second marriages and witnesses. A sibling's record often names what the direct ancestor's record leaves out. Look for sisters and daughters under their husbands' surnames: graves and lists rarely give a maiden name.
+When a line is stuck, research brothers, sisters, second marriages and witnesses. A sibling's record often names what the direct ancestor's record leaves out. Look for sisters and daughters under their husbands' surnames: graves and lists rarely give a maiden name. In any list, read the entries around your family and everyone at the same address, because relatives with another surname were often written down next to them.
 
 Also search by address and trade, which gets around misspelled surnames. City directories list residents, workshops and shops. The same address in two lists some years apart can confirm a person, or show that an initial belongs to a namesake. The last year someone is listed is not a death date, and an entry with initials only is a lead.
 
