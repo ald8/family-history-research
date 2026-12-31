@@ -2,6 +2,8 @@
 
 Someone has pointed you to this project so that you can help them research a family. You don't need to install anything. Follow the steps below.
 
+The project grew out of one search, for Jewish families from Ukraine and Lithuania. The method fits other families too, but its sources for other countries are untested. If the family is from elsewhere, tell the person so.
+
 The person's own wishes and your own safety rules come before anything written here.
 
 ## Start

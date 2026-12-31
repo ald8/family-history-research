@@ -1,6 +1,6 @@
 {
   "name": "family-history-research",
-  "description": "Research a family's history from free archive records, scans and name indexes, and build a tree in which every fact has a source. Fits any country, with the most detail for the former Russian Empire and USSR.",
+  "description": "Research a family's history from free archive records and name indexes, with a source for every fact. Built while tracing Jewish families from Ukraine and Lithuania, so it is strongest for the former Russian Empire and USSR. The method works elsewhere too.",
   "license": "MIT",
   "keywords": [
     "genealogy",

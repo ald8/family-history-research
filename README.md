@@ -4,6 +4,13 @@ Point your AI agent at this project, tell it what you know about your family, an
 
 It came out of a real search. Our agent read 18,707 pages of registry books from the wrong town before one free surname search found the birth record in another city. This project is here so that yours doesn't.
 
+## Made for one case, open to others
+
+We built this while tracing **Jewish families from Ukraine and Lithuania**, in the former Russian Empire and USSR. The sources, the spelling tips and the mistakes come from that search.
+
+- **Your family is from there too:** you can use all of it.
+- **Your family is from somewhere else:** the method and the [lessons](LESSONS.md) still apply. The sources for other countries are only starting points, and we have not traced a family with them.
+
 ## Use it now, with nothing to install
 
 Paste this into any agent that can open web pages, and change the last two sentences:
@@ -41,11 +48,11 @@ npx skills add ald8/family-history-research
 - **Doubt empty results.** It tests each one with a name that must be there, and logs it.
 - **Protect privacy.** It does not search for living people, and never gives your name or email to a site.
 
-## Will it work for my family?
+## What you get, by region
 
 | Where the family lived | What you get |
 | --- | --- |
-| Former Russian Empire and USSR, above all Ukraine and Lithuania | [Sources we used ourselves](skills/family-history-research/references/former-russian-empire.md), with notes on what goes wrong |
+| Former Russian Empire and USSR, above all Jewish families from Ukraine and Lithuania | [Sources we used ourselves](skills/family-history-research/references/former-russian-empire.md), with notes on what goes wrong |
 | About twenty other countries in Europe, North America, Australia, New Zealand and South Africa | The same method and [starting points](skills/family-history-research/references/other-countries.md). We read the sites' own pages but have not traced a family there |
 | Anywhere else | The same method, and steps for the agent to build its own list of sources |
 

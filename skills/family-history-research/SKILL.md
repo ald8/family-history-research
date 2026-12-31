@@ -1,12 +1,12 @@
 ---
 name: "family-history-research"
-description: "Research a family's history and build a sourced family tree from free archive records, scans and name indexes. The method fits any country, with the most detail for the former Russian Empire and USSR, including Jewish and Ukrainian families. Use it whenever someone wants to find ancestors, relatives, a maiden name or a birth, marriage or death record, read an old register, check a kinship claim, or continue an existing tree, even if they only say \"find out about my great-grandfather\"."
+description: "Research a family's history and build a sourced family tree from free archive records, scans and name indexes. Built while tracing Jewish families from Ukraine and Lithuania, so it is strongest for the former Russian Empire and USSR. The method works for other countries too, with untested starting points for sources. Use it whenever someone wants to find ancestors, relatives, a maiden name or a birth, marriage or death record, read an old register, check a kinship claim, or continue an existing tree, even if they only say \"find out about my great-grandfather\"."
 license: MIT
 ---
 
 # Family history research
 
-Build a tree in which every fact can be checked by someone else. This method comes from a real search, mistakes included.
+Build a tree in which every fact can be checked by someone else. This method comes from one real search, for Jewish families from Ukraine and Lithuania, mistakes included. The method fits other families too, but the sources for other countries are untested starting points. If the family is from elsewhere, tell the person so at the start.
 
 Two things ruin family trees: a namesake taken for a relative, and an empty search taken for proof. A third thing ruins the budget: reading scans page by page before anyone has looked for a name index. Most of what follows guards against those three.
 
