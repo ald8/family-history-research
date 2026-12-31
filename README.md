@@ -37,7 +37,7 @@ If your assistant can't open this page, paste the [starter prompt](STARTER-PROMP
 npx skills add ald8/family-history-research
 ```
 
-**Claude app or claude.ai.** Download this repository (Code > Download ZIP) and unzip it. Make a ZIP of the folder `skills/family-history-research`. In Claude, open Plugins > Add > Upload plugin and choose that ZIP. [Claude's help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude) has the current steps.
+**Claude app or claude.ai.** Open Customize > Plugins > Add > Add marketplace > Add from a repository, enter `ald8/family-history-research`, and install the plugin from there. Turn on "Sync automatically" to get our updates. [Claude's help page](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) has the current steps.
 
 ## What it makes your agent do
 
@@ -68,7 +68,7 @@ Even if none of the sources fit, [what went wrong for us](LESSONS.md) can save y
 
 - AI misreads old handwriting, sometimes without saying so. Check key names on the scan yourself.
 - Some sites allow only a person to search. The agent then prepares the search, and you run it.
-- Websites and their terms change. These notes are from December 2026.
+- Websites and their terms change. These notes are from December 2026, and we add to them as our own research goes on.
 
 ## What is in here
 

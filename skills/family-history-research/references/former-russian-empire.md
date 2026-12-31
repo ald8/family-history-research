@@ -27,19 +27,19 @@ For Jewish families, suggest free accounts at JewishGen and FamilySearch on the 
 
 | Source | Good for | Watch out for |
 | --- | --- | --- |
-| [JewishGen](https://www.jewishgen.org/databases/all/), search of all databases | Jewish births, marriages, deaths, revision lists, draft lists, the 1897 census and cards of evacuees in Tashkent, above all for Ukraine and Lithuania. Many rows link to the scan or give its archive reference | Free account. Use Latin letters and the phonetic search, first the surname alone, then surname and town. Surname plus "any field" also finds patronymics. Thin for some towns. Records are added every month, so date each miss and repeat it later |
+| [JewishGen](https://www.jewishgen.org/databases/all/), search of all databases | Jewish births, marriages, deaths, revision lists, draft lists, the 1897 census and cards of evacuees in Tashkent, above all for Ukraine and Lithuania. Many rows link to the scan or give its archive reference | Free account. Use Latin letters and the phonetic search, first the surname alone, then surname and town. Surname plus "any field" also finds patronymics. Thin for some towns. Records are added every month, so date each miss and repeat it later. On an evacuee's card, "жена" (wife) means that the surname is the husband's |
 | [FamilySearch](https://www.familysearch.org), record search | Indexed registers and the 1897 census for parts of Ukraine. Scans open at home | Free account. Cyrillic with exact spelling and the father's name worked. Leave out its user-made Family Tree. Its terms forbid bulk downloads and scraping, so we searched one name at a time in the person's own browser. Its separate full-text search found nothing even for Иванов, so a miss there proves nothing |
 | [forum.j-roots.info](https://forum.j-roots.info) | Volunteer lists of surnames by archive file for Jewish towns, such as the 1897 census of a whole district | Topics open without an account, but the forum's own search does not, so find them with a web search. The lists are folded away: read `textContent`, because the visible text skips them |
-| [archival.name](https://archival.name) | Name index made with AI, mostly for Ukraine: 1897 census, 1926 family cards, Kyiv births 1920–1936, Kyiv deaths, marriages and divorces 1919–1936, Odessa rabbinate indexes, address books, titles of archive files. Also finds people in other roles, such as the doctor named in a death record | **Only the person searches it, not you**, see "archival.name" below. Searching needs no account, opening a record needs a free one. Hourly and daily limits. Readings contain errors |
+| [archival.name](https://archival.name) | Name index made with AI, mostly for Ukraine: 1897 census, 1926 family cards, Kyiv births 1920–1936, Kyiv deaths, marriages and divorces 1919–1936, Odessa rabbinate indexes, address books, titles of archive files. Also finds people in other roles, such as the doctor named in a death record | **Only the person searches it, not you**, see "archival.name" below. Searching needs no account, opening a record needs a free one. Hourly and daily limits. Readings contain errors. A hit with only an initial is a lead until an address or a relative matches |
 | [koreni.org.ua](https://koreni.org.ua) | Indexes and surname lists for Ukraine | Some lists give surnames only |
 | [ukrfamily.com.ua](https://ukrfamily.com.ua) | Name index of residents of Kyiv before 1917 | An index, so find the record itself |
-| [Yad Vashem names database](https://collections.yadvashem.org/en/names) | Victims, evacuation lists, pages of testimony naming parents and maiden names | Testimony is memory. Try the synonym search |
-| [pamyat-naroda.ru](https://pamyat-naroda.ru) and [podvignaroda.ru](https://podvignaroda.ru) | Soviet soldiers, losses, awards. Award cards of 1985 give the birthplace | Full namesakes are common. The first may show a robot check, which only the person may pass |
-| [toldot.com](https://toldot.com/life/cemetery/) | Jewish cemeteries in Russia, Ukraine and Tashkent, with photos of the stones and a list of who is buried together | No account. Search the surname in Cyrillic |
-| A city's own cemetery database, if it has one, such as [ritual-archive.ru](https://ritual-archive.ru) for Yekaterinburg | Exact dates, headstone photos and who shares the plot. A good first step when the town of burial is known | It does not name parents. Typed dates contain mistakes, so read the photo. Let the family confirm the portrait |
-| [gravez.me](https://gravez.me) | Graves in Israel with photos. A headstone often names both parents | No account. Search in Hebrew |
+| [Yad Vashem names database](https://collections.yadvashem.org/en/names) | Victims, pages of testimony naming parents and maiden names, and evacuation lists of 1942 with patronymic, birth year, job and wife. The scan of a list shows the whole family, which can tie a Soviet name to an older Yiddish one | Testimony is memory. Try the synonym search |
+| [pamyat-naroda.ru](https://pamyat-naroda.ru) and [podvignaroda.ru](https://podvignaroda.ru) | Soviet soldiers, losses, awards. Award cards of 1985 give the birthplace | Full namesakes are common. The first may show a robot check, which only the person may pass. After that, the place of birth works as a filter |
+| [toldot.com](https://toldot.com/life/cemetery/) | Jewish cemeteries in Russia, Ukraine and Tashkent, with photos of the stones and a list of who is buried together | No account. Search the surname in Cyrillic. Women are under their married names, so a miss on a maiden name proves nothing |
+| A city's own cemetery database, if it has one, such as [ritual-archive.ru](https://ritual-archive.ru) for Yekaterinburg | Exact dates, headstone photos and who shares the plot. A good first step when the town of burial is known | It does not name parents. Typed dates contain mistakes, so read the photo, and on a worn stone ask the family for a clearer one. Let the family confirm the portrait |
+| [gravez.me](https://gravez.me) | Graves in Israel with photos. A headstone often names both parents | No account. Search in Hebrew. Compare block, row and place: the same place means a shared grave, which can confirm a wife or husband |
 | [раскулаченные.рф](https://раскулаченные.рф) | Dispossessed farmers of the Ural region, some with family members and home village | No account. Needs a village to tell namesakes apart |
-| [bessmertnybarak.com](https://bessmertnybarak.com) | Books of the repressed, by region | Namesakes. The search of ru.openlist.wiki, a similar site, failed our test with Иванов |
+| [bessmertnybarak.com](https://bessmertnybarak.com) | Books of the repressed, by region | Namesakes. [ru.openlist.wiki](https://ru.openlist.wiki) is similar and lists patronymic, year and birthplace. Its search failed our first test with Иванов and worked on a later day, so test it each time |
 | [memory-book.ua](https://memory-book.ua) | Ukrainian Book of Memory | Thin for some regions. The old address memory-book.com.ua is dead |
 
 ### Next, finding aids
@@ -51,7 +51,8 @@ They show what survives and where.
 | [Routes to Roots](https://www.rtrfoundation.org), Archive Database | Which Jewish records survive for a town, with archive references | Spell towns as in Russian, not as in Ukrainian. It has no scans, so look for each reference on Commons |
 | [Ukrainian Wikisource](https://uk.wikisource.org), pages `Архів:…` | Catalogue of the scans on Commons by archive, fond and series, and by Jewish town | A listed file may not be uploaded yet |
 | Union catalogue of register books (Зведений каталог метричних книг), on Commons | Which years survive for a congregation, and in which archive | Newly found books are missing |
-| [eais.archyvai.lt](https://eais.archyvai.lt/repo-ext/) | Catalogue of the Lithuanian archives, with some scans open, revision lists among them | No account. File titles rarely contain surnames |
+| [eais.archyvai.lt](https://eais.archyvai.lt/repo-ext/) | Catalogue of the Lithuanian archives, with some scans open, revision lists among them | No account. Inventories open as PDF files under "Rinkmenos" on the inventory's page. File titles rarely contain surnames. School inventories list certificates by year of graduation |
+| [e-resource.tsdavo.gov.ua](https://e-resource.tsdavo.gov.ua) | Files of ЦДАВО, a central state archive in Kyiv, with open scans | No account |
 | [metriki.gaso-ural.ru](https://metriki.gaso-ural.ru) | Church registers and revision lists of the Sverdlovsk archive up to 1918, scans open | No account. Files are labelled by reference only, so find the village and its reference first |
 | [searcharchives.net.ua](https://searcharchives.net.ua) | File titles and some name indexes of 13 Ukrainian archives in one search, personal files among them. No account | It also returns similar surnames, and most files have no scan |
 
@@ -76,8 +77,10 @@ Read [scanned-books.md](scanned-books.md) first.
 Its terms, as of 30 December 2026, forbid scripts, bots and other automated access, collecting records through many searches, and sharing an account. They do not mention AI assistants, so take the stricter reading. To keep it easy for the person:
 
 - Ask for it when your own index searches are done, and always before reading by eye a book it may cover.
+- A search by town opens with a note on how well the town is covered, and lists the hits by collection. Ask the person to look at that first.
 - Give one search at a time: the surname to type, the "sounds like" setting, and the one collection that matters. Ask for one or two screenshots of that collection, because scrolling through all the results is tedious.
 - Names appear in Polish-style Latin letters, with w for в and sz for ш. A "sounds like" search for the usual English spelling found them.
+- An opened record gives the archive reference and a link to the scan on Commons. Read that scan yourself.
 - A collection that was not opened was not searched, so do not log it as a miss.
 
 ## Tips for these sources
@@ -92,7 +95,9 @@ Books of a townsmen's board (мещанская управа, міщанське
 
 Revision lists have supplementary lists, often a year or so after the main one. They can name wives and brothers that the main list leaves out. Lists of Jews made for resettlement or taxes can reach back before the oldest surviving revision.
 
-For Kyiv, the rabbinate's registers are ЦДІАК fond 1164, series 1, with alphabet volumes that make a fast way in. Registry office books of the 1920s and 1930s are ДАК fond Р-1654. archival.name says it has read every page of the 789 books of this fond on Commons, so have the person search there before you read any of them. People often registered outside their own district, so check the others.
+For Kyiv, the rabbinate's registers are ЦДІАК fond 1164, series 1, with alphabet volumes that make a fast way in. Registry office books of the 1920s and 1930s are ДАК fond Р-1654. archival.name says it has read every page of the 789 books of this fond on Commons, so have the person search there before you read any of them. People often registered outside their own district, so check the others. The fond also has books of surname changes: an entry gives both surnames, the birth date and the address.
+
+To find a married daughter in Kyiv, use the rabbinate's marriage index of 1911–1918 on Commons. It lists the grooms, with the bride's first name beside them, so look under the husband's surname and then open the record.
 
 After the war many lost records were restored, sometimes by court decision and often years later. Look for books marked "поновлені" or "восстановленные", which can hold births and marriages from decades before.
 

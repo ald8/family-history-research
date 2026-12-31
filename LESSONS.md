@@ -18,13 +18,14 @@ We did not measure tokens. We counted pages instead. Every scanned page an agent
 ## The mistakes that put the wrong person in a tree
 
 - **Namesakes.** In one small-town list, two men shared a surname, a first name and a household number. One was the ancestor and the other was his nephew. Wait for a second detail, such as a father's name, an exact date or a spouse.
-- **Typed dates.** A grave database gave a year of death that was twenty years off. The photo of the stone showed the right one. Always open the image.
-- **Dates that mean something else.** We read a date on the back of a school photo as the year of graduation. It was the day the headmaster certified the copy, years later.
+- **One source counted as two.** A grave database gave a year of death that was twenty years off, and we misread the worn stone on its photo the same way. The family had the right year all along, and a clear photo proved it. Ask for one before you call the family wrong.
+- **Dates that mean something else.** We read a date on a school photo as the end of studies. It was the day the school certified the photo, years later. We had even made up a story about an adult student to explain it. The year of graduation stood in the same sentence.
 - **Misread handwriting.** An agent can misread an old hand without saying so. Check key names on the scan yourself, or have a second reader look at the image without telling them the name you expect.
 
 ## The gaps that look like answers
 
-- An index of marriages listed grooms only, so no bride could be found in it.
+- An index of marriages was sorted by groom, so a search for the bride's surname found nothing.
+- Grave databases list women under their married names, so a search for a maiden name found no sisters.
 - A list of a district left out the district's main town.
 - A file title promised years that were not in the file.
 - Some sites find only whole surnames, so a part of a name returns nothing.

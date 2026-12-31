@@ -2,11 +2,12 @@
 
 Read this when the family lived outside the former Russian Empire and USSR.
 
-**How far to trust it.** We have not researched a family with these sites. The facts come from the sites' own pages, and in a few cases from published guides, read on 31 December 2026. Test a site before relying on it, and read its terms. "Person only" means that the terms or a robot check leave the search to the person: prepare the search and the link for them. Searching is free, as far as we could tell, unless the table says otherwise.
+**How far to trust it.** We have not researched a family with these sites, apart from one emigrant to the United States. The facts come from the sites' own pages, and in a few cases from published guides, read on 31 December 2026. Test a site before relying on it, and read its terms. "Person only" means that the terms or a robot check leave the search to the person: prepare the search and the link for them. Searching is free, as far as we could tell, unless the table says otherwise.
 
 ## Start here, for any country
 
 - [FamilySearch](https://www.familysearch.org) has indexed records from many countries. It needs a free account. Use its record search and leave out its shared Family Tree, which users write themselves. Its terms forbid bulk downloading and scraping.
+- For an emigrant to the United States, search FamilySearch with the English spellings of the surname. Match the day and month of birth, because the year is often wrong. Marriage and death records often name the parents. Pages can also show children who may be living: do not search for them or log them.
 - The [FamilySearch Research Wiki](https://www.familysearch.org/en/wiki/Main_Page) tells you, place by place, which records exist, from which year, and where they are. It is free to read.
 - For Jewish families, search [JewishGen](https://www.jewishgen.org) too. It needs a free account.
 

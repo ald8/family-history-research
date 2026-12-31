@@ -81,19 +81,19 @@ Also:
 5. **Log it at once**, including empty results.
 6. **Update tree, sources and notes**, then choose the next weakest link.
 
-When a line is stuck, research brothers, sisters, second marriages and witnesses. A sibling's record often names what the direct ancestor's record leaves out.
+When a line is stuck, research brothers, sisters, second marriages and witnesses. A sibling's record often names what the direct ancestor's record leaves out. Look for sisters and daughters under their husbands' surnames: graves and lists rarely give a maiden name.
 
-Also search by address and trade, which gets around misspelled surnames. City directories list residents, workshops and shops. The last year someone is listed is not a death date, and an entry with initials only is a lead.
+Also search by address and trade, which gets around misspelled surnames. City directories list residents, workshops and shops. The same address in two lists some years apart can confirm a person, or show that an initial belongs to a namesake. The last year someone is listed is not a death date, and an entry with initials only is a lead.
 
 ## 5. Evidence
 
 - Add a parent only when a record names them, or when two independent details match. Anything else goes in the notes as a hypothesis.
 - Judge father and mother separately. A census may prove the father while the mother is only his wife at that date.
 - A match on name and town is a lead, not an identification. Look for a second detail that a namesake would not share: father's name, spouse, exact birth date, address, trade.
-- An index, a copy and a transcription of one record count as one source.
+- An index, a copy and a transcription of one record count as one source. So do a grave database and its own photo of the stone.
 - When records disagree, keep both versions with their sources and say which is likelier and why. An official correction or a record made close to the event usually weighs more.
-- Family memory is a source, but label it as memory. Quote it word for word with the date it was told.
-- Ask what each date is the date of. A date stamped on a photo or a copy may be the day it was certified, not the day of the event.
+- Family memory is a source, but label it as memory. Quote it word for word with the date it was told. If a worn stone or a faint page disagrees with the family, ask for a clearer photo before you call the family wrong.
+- Ask what each date is the date of. A date on a photo or a copy may be the day it was certified, not the day of the event. Read the whole text, front and back, before you use one date from it.
 - Try to break the match you like most. Look in the same book for a second person of that name. Cousins named after one grandfather can share a surname, a first name and nearly an age.
 - Mark uncertain readings as uncertain. Before a link rests on one hard-to-read page, get a fresh reading: give a second reader only the image, without the name you expect. If there is no second reader, write down what you see letter by letter before comparing it with the expected name.
 - Countries changed from the Julian to the Gregorian calendar in different years. Keep the original date and put the converted one beside it.
