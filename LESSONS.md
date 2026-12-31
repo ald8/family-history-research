@@ -21,6 +21,8 @@ We did not measure tokens. We counted pages instead. Every scanned page an agent
 - **One source counted as two.** A grave database gave a year of death that was twenty years off, and we misread the worn stone on its photo the same way. The family had the right year all along, and a clear photo proved it. Ask for one before you call the family wrong.
 - **Dates that mean something else.** We read a date on a school photo as the end of studies. It was the day the school certified the photo, years later. We had even made up a story about an adult student to explain it. The year of graduation stood in the same sentence.
 - **Misread handwriting.** An agent can misread an old hand without saying so. Check key names on the scan yourself, or have a second reader look at the image without telling them the name you expect.
+- **Ages nobody added up.** A simple check of the ages in the finished tree took seconds. It found three mistakes that we had missed while reading: compare each parent's age at every birth, and every stated age with the birth year.
+- **Dead people in lists.** A draft list gave a current age for a child who had died seven years earlier, because it was copied from an older register.
 
 ## The gaps that look like answers
 

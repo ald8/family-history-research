@@ -88,11 +88,13 @@ Also search by address and trade, which gets around misspelled surnames. City di
 ## 5. Evidence
 
 - Add a parent only when a record names them, or when two independent details match. Anything else goes in the notes as a hypothesis.
-- Judge father and mother separately. A census may prove the father while the mother is only his wife at that date.
+- Judge father and mother separately. A census may prove the father while the mother is only his wife at that date. Check her age against the eldest child.
 - A match on name and town is a lead, not an identification. Look for a second detail that a namesake would not share: father's name, spouse, exact birth date, address, trade.
 - An index, a copy and a transcription of one record count as one source. So do a grave database and its own photo of the stone.
-- When records disagree, keep both versions with their sources and say which is likelier and why. An official correction or a record made close to the event usually weighs more.
+- When records disagree, keep both versions with their sources and say which is likelier and why. An official correction or a record made close to the event usually weighs more. Do not pick the date that suits the tree: look at the order of the children and at other ages first.
 - Family memory is a source, but label it as memory. Quote it word for word with the date it was told. If a worn stone or a faint page disagrees with the family, ask for a clearer photo before you call the family wrong.
+- Judge the person and the event separately. It can be very likely that you have the right person while a date they gave stays doubtful.
+- A name in an official list does not prove that the person was alive or lived there. Some lists were copied from older registers.
 - Ask what each date is the date of. A date on a photo or a copy may be the day it was certified, not the day of the event. Read the whole text, front and back, before you use one date from it.
 - Try to break the match you like most. Look in the same book for a second person of that name, and follow each candidate into the next census: a later list that shows one of them dead, moved away or living under another surname removes them in minutes. Cousins named after one grandfather can share a surname, a first name and nearly an age.
 - Mark uncertain readings as uncertain. Before a link rests on one hard-to-read page, get a fresh reading: give a second reader only the image, without the name you expect. If there is no second reader, write down what you see letter by letter before comparing it with the expected name.
@@ -141,7 +143,7 @@ Keep a short list of questions for relatives. Ask for facts only they know: nick
 
 ## 9. Before you report
 
-- Validate the tree file: it opens, every link points to someone, no child is older than a parent.
+- Validate the tree file: it opens, every link points to someone, no child is older than a parent. Then compute the ages: each parent's age at every birth, gaps between children under nine months (twins aside), and every stated age against the birth year. Do the same for the family's notes, which can contradict themselves.
 - Check that everything shared has no living people, contacts or notes about them, including photo captions, hidden data and the search log. A log can name strangers who may be living: remove them too.
 - Lead with what is new and how sure it is. Then list what was searched without success, in the three meanings above, and one best next step.
 - Never present a hypothesis as a find. "Probably", with the reason, is a good result.

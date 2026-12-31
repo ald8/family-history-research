@@ -107,6 +107,10 @@ Books of a townsmen's board (мещанская управа, міщанське
 
 Revision lists have supplementary lists, often a year or so after the main one. They can name wives and brothers that the main list leaves out. Lists of Jews made for resettlement or taxes can reach back before the oldest surviving revision.
 
+In the 1897 census, "сын № 1" means the child of person no. 1, usually the husband. It does not make his wife the mother. In Ashkenazi families, a daughter with the same first name as the living wife is a strong sign of a second marriage.
+
+Draft lists were copied from the family register. One listed a child who had died seven years earlier, with a current age. Men were called up at 21, so the year of a draft list helps to choose between two birth dates.
+
 ### Lithuania before surnames
 
 Jewish families there mostly took surnames in the early 1800s. We went further back in Vilnius this way:
