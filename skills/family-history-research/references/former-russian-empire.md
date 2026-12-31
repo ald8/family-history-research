@@ -105,7 +105,7 @@ Jewish families there mostly took surnames in the early 1800s. We went further b
 3. Follow each candidate forward again. The list of 1813 says what became of the people in the list of 1795: who died, who moved, when and where to.
 4. A match on first name, father's name and age, without a surname, stays a hypothesis.
 
-For the city of Vilnius, eais.archyvai.lt has open scans of the 1765 census and of lists from 1795, about 1805, 1813 and 1816, in fond 515, series 15. You can open a file by its reference: `https://eais.archyvai.lt/repo-ext/search?query=&queryType=ANY_WORD&fond=515&series=15&file=<number>&sortBy=score&sortDirection=desc&pageSize=20&pageIndex=0`. Adding dates to that address broke the search.
+The Vilnius list of about 1805 is indexed on JewishGen, so search there before you read it. For the city of Vilnius, eais.archyvai.lt has open scans of the 1765 census and of lists from 1795, about 1805, 1813 and 1816, in fond 515, series 15. You can open a file by its reference: `https://eais.archyvai.lt/repo-ext/search?query=&queryType=ANY_WORD&fond=515&series=15&file=<number>&sortBy=score&sortDirection=desc&pageSize=20&pageIndex=0`. Adding dates to that address broke the search.
 
 ### Kyiv
 

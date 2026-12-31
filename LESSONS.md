@@ -34,7 +34,7 @@ We did not measure tokens. We counted pages instead. Every scanned page an agent
 ## What worked
 
 1. **Family papers first.** A date on a gravestone led straight to one birth record. A photographer's stamp named the right city.
-2. **Name indexes**, with the surname alone.
+2. **Name indexes**, with the surname alone. Looking up a few names from the scan showed that one index was complete, which saved reading a list of 260 pages.
 3. **Finding aids**, to see which books survive.
 4. **Machine-read text**, such as old city directories.
 5. **Pages by eye, last**, with the same strip of many pages drawn on one sheet. This shows about 50 records at a glance. See [scanned-books.md](skills/family-history-research/references/scanned-books.md).

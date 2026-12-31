@@ -114,13 +114,13 @@ Search every spelling, and record which ones you tried:
 - **Not covered**: the source leaves out the place, year or group. A district list may exclude the main town. An index of marriages may list grooms only. A file may hold other years than its title says.
 - **Not really searched**: the site failed, only part was viewed, or the pages are faint.
 
-Test every empty result with something you know is there. In a database, try a very common local surname: if that finds nothing, the search is broken. In a book or a catalogue, look for a person or file you have already seen in it. Check how the search matches, too: some sites find only whole surnames, so part of a name returns nothing. Log the test with the result.
+Test every empty result with something you know is there. In a database, try a very common local surname: if that finds nothing, the search is broken. In a book or a catalogue, look for a person or file you have already seen in it. Check how the search matches, too: some sites find only whole surnames, so part of a name returns nothing. Where parts do work, search by the first three letters and by the middle of the surname, because an index can misread the ending. Then confirm the find in a later record with clearer spelling. Log the test with the result.
 
 ## 7. Where to search
 
 Work down this list. The regional file names the sites.
 
-1. **Name indexes.** Before opening any scan, ask "has someone already indexed this?" and log where you looked. Try the surname alone first, with no town. If the surname is common, add the father's name or a year instead of the town. Volunteer lists on forums count too.
+1. **Name indexes.** Before opening any scan, ask "has someone already indexed this?" and log where you looked. Try the surname alone first, with no town. If the surname is common, add the father's name or a year instead of the town. Volunteer lists on forums count too. To see whether an index covers a whole book, take four or five surnames from the start, middle and end of the scan and look each one up. If all are there, search the index and do not read the book.
 2. **Finding aids**: catalogues that show which books survive for a place, and in which archive.
 3. **Machine-read text**: directories, newspapers, handwriting search. The letters are misread, so try shorter forms.
 4. **Pages by eye**, last. Read [references/scanned-books.md](references/scanned-books.md) first.
