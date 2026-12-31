@@ -1,0 +1,11 @@
+# Keep your own family's data out of this repository
+*.ged
+*.csv
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.zip
+notes.md
+living*/
+.DS_Store
