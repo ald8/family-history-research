@@ -7,7 +7,7 @@ Read this when the family lived outside the former Russian Empire and USSR.
 ## Start here, for any country
 
 - [FamilySearch](https://www.familysearch.org) has indexed records from many countries. It needs a free account. Use its record search and leave out its shared Family Tree, which users write themselves. Its terms forbid bulk downloading and scraping.
-- For an emigrant to the United States, search FamilySearch with the English spellings of the surname. Match the day and month of birth, because the year is often wrong. Marriage and death records often name the parents. Pages can also show children who may be living: do not search for them or log them.
+- For someone who moved to the United States, see "Emigrants to the United States" below.
 - The [FamilySearch Research Wiki](https://www.familysearch.org/en/wiki/Main_Page) tells you, place by place, which records exist, from which year, and where they are. It is free to read.
 - For Jewish families, search [JewishGen](https://www.jewishgen.org) too. It needs a free account.
 
@@ -37,6 +37,19 @@ Read this when the family lived outside the former Russian Empire and USSR.
 | Australia | [Trove](https://trove.nla.gov.au) | Newspapers from 1803, mostly to 1954 | We could not open its terms |
 | New Zealand | [BDM Historical Records](https://bdmhistoricalrecords.dia.govt.nz) | Births over 100 years ago, marriages over 75, deaths over 50 | Copies cost money |
 | South Africa | [eGGSA](https://www.eggsa.org) | Church registers, gravestones, passenger lists, copied by volunteers | Described from a published guide |
+
+## Emigrants to the United States
+
+We traced one this way, mostly in FamilySearch's record search.
+
+1. **Records made in America.** Search with the English spellings of the surname. Match the day and month of birth, because the year is often wrong. Marriage and death records often name the parents.
+2. **The ship.** In passenger lists, search the surname alone, in the spelling used before emigration, over several years. The later American spelling found nothing for us.
+3. **Who came with them.** Look at everyone with that surname who landed on the same day. A parent, brother or sister beside them proves the identity.
+4. **The year of arrival.** A naturalization petition can name the right ship, day and month, but the wrong year. Treat the year as a hint and search the years around it, above all when the age at arrival looks too low.
+5. **Both pages of the list.** From 1907 a passenger list runs over two pages. The first names the nearest relative left at home, and the second the relative they were going to. The index leaves much of this out, so read the scan.
+6. **The next census.** New arrivals are often lodgers, with the first name missing or Americanized.
+
+Pages can also show children who may be living. Do not search for them or log them.
 
 ## A country that is not in the table
 

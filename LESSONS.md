@@ -29,6 +29,7 @@ We did not measure tokens. We counted pages instead. Every scanned page an agent
 - An index of marriages was sorted by groom, so a search for the bride's surname found nothing.
 - We logged a list as read after finding our own household in it. A married sister stood on the lines directly above.
 - Grave databases list women under their married names, so a search for a maiden name found no sisters.
+- A search of passenger lists under the American spelling found nothing. The person had travelled under the old spelling, and the petition for citizenship gave the wrong year.
 - A list of a district left out the district's main town.
 - An index covered only 178 of a list's 219 sheets. The suburbs, the part we needed, were on the other 41.
 - A file title promised years that were not in the file.
